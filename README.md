@@ -61,12 +61,12 @@ Developed as a beginner-level C programming project.
 
 ## 📸 Output 1
 
-![Project Output][output1.png]
+![Project Output](output1.png)
 
 ## 📸 Output 2
 
-![Project Output]{output2.png}
+![Project Output](output2.png)
 
 ## 📸 Output 3
 
-![Project Output]{output3.png}
+![Project Output](output3.png)
